@@ -1,0 +1,51 @@
+.surprise-hand {
+  color: #17272b;
+  background: #fffdf6;
+  border: 1px solid #c9c1ad;
+  border-radius: 9px;
+  padding: 11px;
+  font: 500 13px/1.35 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.surprise-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+.surprise-heading strong { font: 800 17px Georgia, serif; }
+.surprise-heading span, .surprise-scope { color: #60716c; font-size: 11px; font-weight: 700; }
+.surprise-cards { display: flex; gap: 7px; overflow-x: auto; padding: 2px 1px 5px; }
+.surprise-card {
+  flex: 0 0 91px;
+  min-width: 91px;
+  min-height: 76px;
+  display: grid;
+  grid-template-columns: 25px 1fr;
+  grid-template-rows: 1fr auto;
+  align-items: center;
+  gap: 1px 5px;
+  padding: 7px;
+  border: 1px solid #b8ac92;
+  border-radius: 7px;
+  background: #f7f0df;
+  color: #17272b;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.surprise-card:hover, .surprise-card.is-selected { border-color: #287a94; background: #e2eff0; box-shadow: inset 0 0 0 1px #287a94; }
+.surprise-icon { grid-row: 1 / 3; color: #a45c37; font-size: 21px; text-align: center; }
+.surprise-name { align-self: end; font-size: 12px; font-weight: 850; }
+.surprise-scope { align-self: start; text-transform: uppercase; letter-spacing: .06em; font-size: 9px; }
+.surprise-empty { margin: 3px 0; color: #60716c; }
+.surprise-detail { margin-top: 8px; padding: 10px; border-radius: 7px; background: #f4eedf; border-left: 4px solid #e5b64f; }
+.surprise-detail-title { font: 800 16px Georgia, serif; }
+.surprise-detail p { margin: 5px 0; }
+.surprise-target-label { display: block; margin-top: 9px; font-size: 12px; font-weight: 800; }
+.surprise-target { display: block; width: 100%; min-height: 44px; margin-top: 4px; padding: 8px; border: 1px solid #b8ac92; border-radius: 6px; background: #fffdf6; color: #17272b; font: inherit; }
+.surprise-preview { padding: 8px; border-radius: 5px; background: #fffdf6; font-weight: 750; }
+.surprise-error { color: #9d392b; font-weight: 750; }
+.surprise-actions { display: flex; gap: 8px; margin-top: 7px; }
+.surprise-actions button { min-height: 44px; flex: 1; border: 1px solid #203238; border-radius: 6px; padding: 8px 10px; font: 800 13px system-ui, sans-serif; cursor: pointer; touch-action: manipulation; }
+.surprise-confirm { background: #287a94; color: #fff; }
+.surprise-confirm:disabled { opacity: .48; cursor: not-allowed; }
+.surprise-cancel { background: #fffdf6; color: #17272b; }
+@media (max-width: 430px) {
+  .surprise-hand { padding: 9px; }
+  .surprise-card { flex-basis: 84px; min-width: 84px; }
+}
