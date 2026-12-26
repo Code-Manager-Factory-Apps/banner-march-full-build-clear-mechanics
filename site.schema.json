@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "theme": {"primary": "#17272b", "accent": "#c65c49", "surface": "#f0eadb", "text": "#17272b"},
+  "meta": {"title": "Banner March — The Saltwind Reach", "description": "A pocket campaign of banners, drawn regions, surprise cards, and real-time regiment clashes."},
+  "hero": {"headline": "Hold the Saltwind Reach.", "subheadline": "Eleven regions. One narrow coast. Your banner begins in the western uplands; the rival marshal is already moving.", "cta_label": "New Campaign", "cta_href": "#newGame", "image": ""},
+  "sections": [
+    {"id": "field-guide", "type": "rules", "heading": "Field guide · first dispatch", "items": [
+      {"id": "campaign", "name": "The campaign", "price": "", "description": "Claim every rival capital to win, or lose when your last region falls. Each turn, collect regional income, pay upkeep, then draw a surprise card.", "image": ""},
+      {"id": "terrain", "name": "Terrain & battle", "price": "", "description": "Plains bring steady income, mountains add +2 defender strength, forests reduce incoming ranged damage, and river crossings reduce attacker strength by 2. Choose auto-resolve or a real-time regiment duel.", "image": ""},
+      {"id": "marching", "name": "March & recruit", "price": "", "description": "Select or drag from a region you own. Neighbors glow. Leave one soldier behind; recruit exactly two troops for three gold.", "image": ""},
+      {"id": "cards", "name": "Surprise cards", "price": "", "description": "Inspect each card to see its exact effect before confirming. Cards can change map troops, gold, or battle strength.", "image": ""}
+    ]}
+  ],
+  "footer": {"note": "A self-contained field prototype · no external assets or audio."}
+}
