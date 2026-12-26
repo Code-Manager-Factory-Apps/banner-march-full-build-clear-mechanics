@@ -1,0 +1,28 @@
+#mapHost { width: min(100%, 360px); margin-inline: auto; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+#map { display: block; width: 100%; height: auto; max-height: 72vh; overflow: visible; font-family: Georgia, 'Times New Roman', serif; touch-action: none; }
+.map-sea-label { fill: #547a7c; font: 10px Georgia, serif; letter-spacing: 2px; }
+.map-road { fill: none; stroke: #8c8069; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 4 5; opacity: .7; pointer-events: none; }
+.province { cursor: pointer; outline: none; }
+.province-shape { stroke: #f0eadb; stroke-width: 3; stroke-linejoin: round; filter: url(#lift); transition: fill .16s, stroke .16s, opacity .16s; }
+.owner-player { fill: #287a94; }
+.owner-enemy { fill: #c65c49; }
+.owner-neutral { fill: #9c9b8c; }
+.province-shape.is-selected { stroke: #e5b64f; stroke-width: 5; }
+.province:focus .province-shape { stroke: #e5b64f; stroke-width: 5; }
+.province.is-legal .province-shape { stroke: #e5b64f; stroke-width: 4; stroke-dasharray: 5 3; }
+.province.is-origin .province-shape { stroke: #17272b; stroke-width: 4; }
+.terrain-mark { fill: #fffdf6; font: bold 15px Georgia, serif; paint-order: stroke; stroke: #17272b; stroke-width: 2px; stroke-linejoin: round; pointer-events: none; }
+.province-label { fill: #fffdf6; font: bold 9.5px Georgia, serif; paint-order: stroke; stroke: #17272b; stroke-width: 2.5px; stroke-linejoin: round; pointer-events: none; }
+.capital-crown { fill: #e5b64f; font: bold 15px Georgia, serif; paint-order: stroke; stroke: #17272b; stroke-width: 2px; pointer-events: none; }
+.income-label { fill: #fffdf6; font: bold 8px Georgia, serif; paint-order: stroke; stroke: #17272b; stroke-width: 2.5px; stroke-linejoin: round; pointer-events: none; opacity: .95; }
+.army-token { cursor: grab; touch-action: none; outline: none; }
+.army-token:focus .token-halo, .army-token.is-dragging .token-halo { stroke: #e5b64f; stroke-width: 4; }
+.army-token.is-dragging { opacity: .45; cursor: grabbing; }
+.token-halo { fill: #fffdf6; stroke: #17272b; stroke-width: 1.5; }
+.token-disc { stroke: #fffdf6; stroke-width: 1.5; }
+.token-count { fill: #fffdf6; font: bold 11px system-ui, sans-serif; pointer-events: none; }
+.drag-ghost { pointer-events: none; }
+.drag-ghost circle { fill: #e5b64f; stroke: #17272b; stroke-width: 2; opacity: .92; }
+.drag-ghost text { fill: #17272b; font: bold 12px system-ui, sans-serif; }
+@media (max-width: 420px) { #map { max-height: 65vh; } }
+.map-road.is-route { stroke: #e5b64f; stroke-width: 5; stroke-dasharray: none; opacity: 1; }
